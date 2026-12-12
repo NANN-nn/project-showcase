@@ -6,7 +6,7 @@
 
 ## End of Shift
 
-**第一人称解谜游戏 · Unity / Blender · 含 AI 辅助制作的界面插图**
+**第一人称解谜游戏 · Unity / Blender · 含 AI 辅助制作的界面插图**　｜　[下载 Windows 试玩版 · 188 MiB](https://github.com/NANN-nn/project-showcase/releases/download/v1.0/EndOfShift-AI-Latest.zip)
 
 夜班开始时，控制室的三台监视器同时显示不同房间。对照日常照片发现异样后，玩家需要离开监控台，到现场确认原因，决定该带什么工具、怎样处理。
 
@@ -15,7 +15,7 @@
 **我负责主要玩法设计与制作**
 
 - 设计 5 类异常的识别线索、触发条件和处置步骤。比如气阀失常时，玩家要根据指针位置交替加压和减压，让三个通道都保持稳定。
-- 在 Unity 中搭建控制室，接入三路实时画面，整合 Blender 场景、道具交互和设备面板，让玩家能从现场的操作结果判断异常是否解除。
+- 在 Unity 中搭建控制室，接入三路实时画面，整合 Blender 场景、道具交互和设备面板，根据当前任务显示气阀、电闸或粉碎机的方向提示。进入监控或操作面板时，收起相应引导，避免遮挡关键画面。
 
 <details><summary>查看员工手册与气阀操作界面</summary>
 
@@ -25,7 +25,7 @@
 
 ## The Last Signal
 
-**3D 叙事解谜游戏 · Unity**
+**3D 叙事解谜游戏 · Unity**　｜　[下载 Windows 试玩版 · 135 MiB](https://github.com/NANN-nn/project-showcase/releases/download/v1.0/TheLastSignal-Windows.zip)
 
 在失联的 ECHO-7 空间站，玩家只能通过摄像头观察环境，向机器人 PICO 输入文字指令。看清它的位置、判断它能到达哪里，是解开谜题的第一步。
 
@@ -44,9 +44,9 @@
 
 刚学养花时，用户可能看懂了教程，却不知道眼前这盆植物该怎么处理。我把问答入口做成一片贴在屏幕边缘的叶子。点开后，藤蔓伙伴会在当前页面展开，用户可以边看养护记录边提问。
 
-<img src="media/plant0.png" width="31%" alt="收起时的叶片入口"> <img src="media/plant1.png" width="31%" alt="藤蔓伙伴与页内问答示例"> <img src="media/plant2.png" width="31%" alt="养护日历">
+<img src="media/plant0.png" width="31%" alt="收起时的叶片入口"> <img src="media/plant1.png" width="31%" alt="藤蔓伙伴与页内问答示例"> <img src="media/plant2.png" width="31%" alt="小屏手机上的对话布局">
 
-*前两张为新版植物伙伴的交互示例，使用演示数据。第三张展示养护日历。*
+*从左到右依次为叶片入口、页内问答和小屏手机布局。对话使用演示数据。*
 
 **我负责产品设计与开发**
 
@@ -71,5 +71,12 @@
 <img src="media/scene2.jpg" width="49%" alt="场景版本历史"> <img src="media/scene1.jpg" width="49%" alt="团队功能展示：对象批注">
 
 *以上为演示项目界面，依次展示场景编辑、版本历史与对象批注。*
+
+---
+
+**试玩说明**　请在 Windows 上完整解压游戏压缩包，保留同目录的运行库和数据文件，再运行 `EndOfShift.exe` 或 `The Last Signal.exe`。PenPair 与 SceneForge 可点击截图查看原图。
+
+
+
 
 
