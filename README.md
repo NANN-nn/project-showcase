@@ -6,11 +6,11 @@
 
 ## End of Shift
 
-**第一人称解谜游戏 · Unity / Blender**　｜　[下载 Windows 试玩版 · 182 MB](https://github.com/NANN-nn/project-showcase/releases/download/v1.0/EndOfShift-Windows.zip)
+**第一人称解谜游戏 · Unity / Blender · 含 AI 辅助制作的界面插图**
 
 夜班开始时，控制室的三台监视器同时显示不同房间。对照日常照片发现异样后，玩家需要离开监控台，到现场确认原因，决定该带什么工具、怎样处理。
 
-![控制室的三路监控](media/shift0.png)
+![游戏开始界面](media/shift0.png)
 
 **我负责主要玩法设计与制作**
 
@@ -25,7 +25,7 @@
 
 ## The Last Signal
 
-**3D 叙事解谜游戏 · Unity**　｜　[下载 Windows 试玩版 · 136 MB](https://github.com/NANN-nn/project-showcase/releases/download/v1.0/TheLastSignal.zip)
+**3D 叙事解谜游戏 · Unity**
 
 在失联的 ECHO-7 空间站，玩家只能通过摄像头观察环境，向机器人 PICO 输入文字指令。看清它的位置、判断它能到达哪里，是解开谜题的第一步。
 
@@ -42,30 +42,34 @@
 
 **植物养护移动应用 · React Native / Expo / Node.js / SQLite**
 
-新手选好一盆植物后，可以先了解它的生长习性，再查看今天需要做的事。准备出门时，还能提前安排离家期间的养护。
+刚学养花时，用户可能看懂了教程，却不知道眼前这盆植物该怎么处理。我把问答入口做成一片贴在屏幕边缘的叶子。点开后，藤蔓伙伴会在当前页面展开，用户可以边看养护记录边提问。
 
-<img src="media/plant0.png" width="31%" alt="种植教学"> <img src="media/plant1.png" width="31%" alt="日常养护"> <img src="media/plant2.png" width="31%" alt="养护日历">
+<img src="media/plant0.png" width="31%" alt="收起时的叶片入口"> <img src="media/plant1.png" width="31%" alt="藤蔓伙伴与页内问答示例"> <img src="media/plant2.png" width="31%" alt="养护日历">
+
+*前两张为新版植物伙伴的交互示例，使用演示数据。第三张展示养护日历。*
 
 **我负责产品设计与开发**
 
-- 围绕用户当前选中的植物，串联种植教学、当日任务和养护日历。用户完成任务后，可以回到日历核对养护记录。
-- 实现从上传植物照片到查看可能原因和养护建议的流程。接入图片分析与文字建议服务，完成云端部署，并用示例图片和文字请求验证返回结果。
+- 设计并实现植物伙伴的拖动、贴边收起和展开交互。切换页面时保留本次会话，根据用户正在查看的植物、课程或养护日期补充提问背景。
+- 串联种植教学、日常任务、养护日历和离家计划。接入图片分析与文字建议服务，支持上传植物照片，查看可能的原因和养护建议。
 
 ## SceneForge
 
-**浏览器端 3D 场景搭建工具 · 团队项目**
+**浏览器端 3D 场景搭建工具 · Vue / Three.js · 团队项目**
 
 用户可以从空白项目开始，挑选模型、布置场景并保存。团队成员可以把意见直接标在对应物体上，减少反复描述位置的沟通成本。
 
-![模型库、庭院场景和属性面板](media/scene0.png)
+![庭院场景和属性面板](media/scene0.jpg)
+
+[查看庭院示例的场景数据](SceneForge-Courtyard.json) · 17 个对象，包括平台、廊柱和台阶，可查看各对象的位置、角度和尺寸。
 
 **我负责网站整体搭建与模块整合**
 
 - 设计项目列表、模型库和编辑器之间的操作流程，串联新建项目、选取素材、保存和重新打开场景的过程。
 - 把模型库、3D 视口和属性面板接入同一编辑器，支持在场景中放置模型、调整位置、旋转和缩放。
 
-<img src="media/scene2.png" width="49%" alt="选中模型进行编辑"> <img src="media/scene1.png" width="49%" alt="团队功能展示：对象批注">
+<img src="media/scene2.jpg" width="49%" alt="场景版本历史"> <img src="media/scene1.jpg" width="49%" alt="团队功能展示：对象批注">
 
----
+*以上为演示项目界面，依次展示场景编辑、版本历史与对象批注。*
 
-**试玩说明**　请在 Windows 上完整解压游戏压缩包，保留同目录的运行库和数据文件，再运行 `EndOfShift.exe` 或 `The Last Signal.exe`。PenPair 与 SceneForge 可点击截图查看原图。
+
